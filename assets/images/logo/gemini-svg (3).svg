@@ -1,0 +1,8 @@
+<svg width="155" height="35" viewBox="0 0 155 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="2" y="7.5" width="20" height="20" rx="4" fill="#055F59"/>
+  <path d="M12 12V23M7.5 17.5H16.5" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+  
+  <text x="26" y="26" font-family="Arial, sans-serif" font-size="24" font-weight="900" fill="#0C193D">AJJ</text>
+  
+  <text x="79" y="25.5" font-family="Arial, sans-serif" font-size="12" font-weight="900" fill="#055F59" letter-spacing="0.1">PHARMACY</text>
+</svg>
